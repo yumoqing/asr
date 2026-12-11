@@ -25,7 +25,6 @@ def save_base64_wav(base64_data, output_file,sample_rate=16000, num_channels=1):
 
 async def generate(request, kw):
 	params_kw = kw.get('params_kw', DictObject())
-	info(f'{params_kw=}')
 	model = params_kw.model
 	audio_file = params_kw.audio_file
 	if not audio_file:
